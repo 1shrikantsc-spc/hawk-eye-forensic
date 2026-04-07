@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.env
+.venv/
+
+# Flask
+instance/
+.webassets-cache
+
+# Data & Uploads (exclude sensitive/large runtime data)
+data/uploads/
+data/sketches/
+data/images/
+data/persons.json
+
+# DeepFace cache
+*.pkl
+
+# Logs & temp files
+*.log
+*.txt.bak
+error_log*.txt
+pip_out*.txt
+py_versions*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user

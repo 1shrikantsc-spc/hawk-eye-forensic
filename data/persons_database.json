@@ -1,0 +1,52 @@
+{
+    "nextRollNumber": {
+        "male": 2,
+        "female": 2
+    },
+    "persons": [
+        {
+            "rollNumber": "M2025001",
+            "name": "John Doe",
+            "gender": "man",
+            "age": 32,
+            "dateAdded": "2026-01-27",
+            "facialElements": {
+                "head": "02",
+                "hair": "06",
+                "eyes": "01",
+                "eyebrows": "02",
+                "nose": "01",
+                "lips": "01",
+                "ears": "01",
+                "facialHair": "none"
+            },
+            "customAdjustments": {},
+            "metadata": {
+                "status": "test",
+                "category": "sample"
+            }
+        },
+        {
+            "rollNumber": "F2025001",
+            "name": "Jane Smith",
+            "gender": "woman",
+            "age": 28,
+            "dateAdded": "2026-01-27",
+            "facialElements": {
+                "head": "02",
+                "hair": "02",
+                "eyes": "01",
+                "eyebrows": "01",
+                "nose": "02",
+                "lips": "02",
+                "ears": "01",
+                "facialHair": "none"
+            },
+            "customAdjustments": {},
+            "metadata": {
+                "status": "test",
+                "category": "sample"
+            }
+        }
+    ]
+}
